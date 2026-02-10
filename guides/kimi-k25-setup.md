@@ -1,0 +1,3 @@
+# Kimi K2.5 Setup
+
+Anleitung folgt...

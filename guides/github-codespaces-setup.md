@@ -1,0 +1,3 @@
+# GitHub Codespaces Setup
+
+Ausführliche Anleitung folgt...

@@ -1,0 +1,3 @@
+# Gemini 3.0 Flash Setup
+
+Anleitung folgt...

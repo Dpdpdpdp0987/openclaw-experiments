@@ -1,0 +1,3 @@
+# DeepSeek V3.2 Setup
+
+Anleitung folgt...
